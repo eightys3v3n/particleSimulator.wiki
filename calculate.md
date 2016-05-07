@@ -1,0 +1,6 @@
+calculate.{c,h}pp contains the following functions. it's purpose is to contain the formulas for calculating values specific to one or more objects. 
+
+* [[Displacement|displacementStructure]] [[calc_displacement|calcDisplacementFunction]]([[Particle|particleStructure]] x, [[Particle|particleStructure]] y) this function returns the displacement for particle x and y, relative to particle x, in metres and degrees.
+* long double [[calc_force|calcForceFunction]]([[Particle|particleStructure]] x, [[Particle|particleStructure]] y, [[Displacement|displacementStructure]] displacement) this function returns the gravitational force that particle y *synonym for enacts, works, effects* on particle x, in newtons.
+* long double [[calc_acceleration|calcAccelerationFunction]]([[Particle|particleStructure]] x, [[Particle|particleStructure]] y, long double force) this function calculates the acceleration of particle x toward particle y based on the force.
+* long double [[calc_velocity|calcVelocityFunction]](long double acceleration) this function returns the acceleration. it really isn't needed.
