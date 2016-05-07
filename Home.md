@@ -1,3 +1,3 @@
 #Welcome to the particleSimulator wiki!
-[[files|files]]
-[functions](https://github.com/eightys3v3n/particleSimulator/wiki/functions)
+[[list of project files|files]]
+[[list of functions|functions]]
