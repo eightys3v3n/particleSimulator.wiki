@@ -1,1 +1,10 @@
-this is a list of links to the pages for all the files
+* [[main|files/main]]
+* [[calculate|files/calculate]]
+* [[graphics|files/graphics]]
+* [[input|files/input]]
+* [[interpreter|files/interpreter]]
+* [[math|files/math]]
+* [[parse|files/parse]]
+* [[particle|files/particle]]
+* [[simulation|files/simulation]]
+* [[structures|files/structures]]
