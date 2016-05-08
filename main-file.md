@@ -1,0 +1,2 @@
+main.cpp is the runtime loop for the program along with lines for using the interpreter to initialize various things like the window and [[particles|particleStorage]] array.
+main.hpp contains the definition for any and all variables that are not function specific and their default values. in other files they are used with 'extern varType var'.
