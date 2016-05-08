@@ -1,4 +1,4 @@
-calculate.{c,h}pp contains the following functions. it's purpose is to contain the formulas for calculating values specific to one or more objects. 
+calculate.{c,h}pp contains the following functions. its purpose is to contain the formulas for calculating values specific to one or more objects. 
 
 * [[Displacement|displacementStructure]] [[calc_displacement|calcDisplacementFunction]]([[Particle|particleStructure]] x, [[Particle|particleStructure]] y) this function returns the displacement for particle x and y, relative to particle x, in metres and degrees.
 * long double [[calc_force|calcForceFunction]]([[Particle|particleStructure]] x, [[Particle|particleStructure]] y, [[Displacement|displacementStructure]] displacement) this function returns the gravitational force that particle y *synonym for enacts, works, effects* on particle x, in newtons.
