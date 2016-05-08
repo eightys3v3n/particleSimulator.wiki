@@ -8,8 +8,8 @@ particle.{c,h}pp contains the following functions. its purpose is to manage all 
 * void [[reflect|reflectFunction]]( std::string id ) was used to reflect [[particle|particleStorage]][id] back onto the screen if it was going to move off in the next [[time|universeTime]]. not used currently.
 * std::string [[newParticle|newParticleFunction]]() generates a new particle randomly on the screen.
 * std::string [[newParticle|newParticleFunction]](int x, int y) generates a new particle at (x,y).
-* void [[holdParticle|holdParticleFunction]]( std::string id ) sets the .freeze and .hold flag of [[particle|particleStorage]][id].
-* void [[releaseParticle|releaseParticleFunction]]( std::string id ) unsets the .freeze and .hold flag of [[particle|particleStorage]][id]
+* void [[holdParticle|holdParticleFunction]]( std::string id ) sets the .frozen and .hold flag of [[particle|particleStorage]][id].
+* void [[releaseParticle|releaseParticleFunction]]( std::string id ) unsets the .frozen and .hold flag of [[particle|particleStorage]][id]
 * void [[markDeleted|markDeletedFunction]]( std::string id ) sets the .remove flag for [[particle|particleStorage]][id]
 * void [[deleteParticles|deleteParticlesFunction]]() actually erases all particles with their .remove flag set.
 * void [[resize|resizeFunction]](unsigned int newParticleCount) creates/deletes particles to achieve the newParticleCount.
